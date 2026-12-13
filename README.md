@@ -1,55 +1,8 @@
-# goose docs website
+# goose docs
 
-The documentation is available at [pressly/goose docs](pressly.github.io/goose)
+The goose documentation moved to the [pressly/goose](https://github.com/pressly/goose) repository.
 
-Installation instructions from here:
+- Read the docs: https://pressly.github.io/goose/
+- Edit the docs: the [`docs` branch](https://github.com/pressly/goose/tree/docs)
 
-https://squidfunk.github.io/mkdocs-material/getting-started/
-
-### Create project
-
-```bash
-mkdocs new .
-```
-
-### Preview project
-
-```bash
-make preview
-```
-
-Available at: http://localhost:8000
-
-### How to update mkdocs-insiders
-
-Keep pip3 up-to-date
-
-    python3.11 -m pip install --upgrade pip
-
----
-
-https://squidfunk.github.io/mkdocs-material/insiders/getting-started/#with-git
-
-    cd $HOME/src/github.com/squidfunk
-    pip install -e mkdocs-material-insiders
-
-### Install plugins
-
-From https://github.com/datarobot/mkdocs-redirects
-
-    pip install mkdocs-redirects
-    pip install mkdocs-rss-plugin
-    pip install 'mkdocs-material[imaging]'
-
-## Virtual environment
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-## Install mkdocs
-
-```bash
-pip install git+https://github.com/squidfunk/mkdocs-material-insiders.git
-```
+This repository is no longer in use.
